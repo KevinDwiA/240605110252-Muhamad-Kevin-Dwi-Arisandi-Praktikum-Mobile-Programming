@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "159557934974",
+    "project_id": "rasa-uas",
+    "storage_bucket": "rasa-uas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:159557934974:android:bb25548be8d65e215a1d2f",
+        "android_client_info": {
+          "package_name": "com.example.rasa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClbNxJcbagq4ectbRpkKL-tzm4cWrv9M4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
